@@ -1,0 +1,1511 @@
+{
+ "generated_at": "2026-01-01T00:00:00+00:00",
+ "competitions": [
+  {
+   "id": "sr:competition:2001",
+   "name": "ATP Basel, Switzerland",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2002",
+   "name": "ATP Basel, Switzerland Men Singles",
+   "parent_id": "sr:competition:2001",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2003",
+   "name": "ATP Basel, Switzerland Men Doubles",
+   "parent_id": "sr:competition:2001",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2004",
+   "name": "ATP Madrid, Spain",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2005",
+   "name": "ATP Madrid, Spain Men Singles",
+   "parent_id": "sr:competition:2004",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2006",
+   "name": "ATP Madrid, Spain Men Doubles",
+   "parent_id": "sr:competition:2004",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2007",
+   "name": "ATP Madrid, Spain Mixed Mixed",
+   "parent_id": "sr:competition:2004",
+   "type": "mixed",
+   "gender": "mixed",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2008",
+   "name": "ATP Dubai, UAE",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2009",
+   "name": "ATP Dubai, UAE Men Singles",
+   "parent_id": "sr:competition:2008",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2010",
+   "name": "ATP Dubai, UAE Men Doubles",
+   "parent_id": "sr:competition:2008",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2011",
+   "name": "ATP Vienna, Austria",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2012",
+   "name": "ATP Vienna, Austria Men Singles",
+   "parent_id": "sr:competition:2011",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2013",
+   "name": "ATP Vienna, Austria Men Doubles",
+   "parent_id": "sr:competition:2011",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2014",
+   "name": "ATP Vienna, Austria Mixed Mixed",
+   "parent_id": "sr:competition:2011",
+   "type": "mixed",
+   "gender": "mixed",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2015",
+   "name": "ATP Paris, France",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2016",
+   "name": "ATP Paris, France Men Singles",
+   "parent_id": "sr:competition:2015",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2017",
+   "name": "ATP Paris, France Men Doubles",
+   "parent_id": "sr:competition:2015",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2018",
+   "name": "ATP Doha, Qatar",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2019",
+   "name": "ATP Doha, Qatar Men Singles",
+   "parent_id": "sr:competition:2018",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2020",
+   "name": "ATP Doha, Qatar Men Doubles",
+   "parent_id": "sr:competition:2018",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2021",
+   "name": "ATP Doha, Qatar Mixed Mixed",
+   "parent_id": "sr:competition:2018",
+   "type": "mixed",
+   "gender": "mixed",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2022",
+   "name": "ATP Tokyo, Japan",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2023",
+   "name": "ATP Tokyo, Japan Men Singles",
+   "parent_id": "sr:competition:2022",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2024",
+   "name": "ATP Tokyo, Japan Men Doubles",
+   "parent_id": "sr:competition:2022",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2025",
+   "name": "ATP Tokyo, Japan Mixed Mixed",
+   "parent_id": "sr:competition:2022",
+   "type": "mixed",
+   "gender": "mixed",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2026",
+   "name": "ATP Pune, India",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2027",
+   "name": "ATP Pune, India Men Singles",
+   "parent_id": "sr:competition:2026",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2028",
+   "name": "ATP Pune, India Men Doubles",
+   "parent_id": "sr:competition:2026",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:3",
+    "name": "ATP"
+   }
+  },
+  {
+   "id": "sr:competition:2029",
+   "name": "WTA Doha, Qatar",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2030",
+   "name": "WTA Doha, Qatar Women Singles",
+   "parent_id": "sr:competition:2029",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2031",
+   "name": "WTA Doha, Qatar Women Doubles",
+   "parent_id": "sr:competition:2029",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2032",
+   "name": "WTA Paris, France",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2033",
+   "name": "WTA Paris, France Women Singles",
+   "parent_id": "sr:competition:2032",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2034",
+   "name": "WTA Paris, France Women Doubles",
+   "parent_id": "sr:competition:2032",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2035",
+   "name": "WTA Paris, France Mixed Mixed",
+   "parent_id": "sr:competition:2032",
+   "type": "mixed",
+   "gender": "mixed",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2036",
+   "name": "WTA Rome, Italy",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2037",
+   "name": "WTA Rome, Italy Women Singles",
+   "parent_id": "sr:competition:2036",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2038",
+   "name": "WTA Rome, Italy Women Doubles",
+   "parent_id": "sr:competition:2036",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2039",
+   "name": "WTA Vienna, Austria",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2040",
+   "name": "WTA Vienna, Austria Women Singles",
+   "parent_id": "sr:competition:2039",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2041",
+   "name": "WTA Vienna, Austria Women Doubles",
+   "parent_id": "sr:competition:2039",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2042",
+   "name": "WTA Dubai, UAE",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2043",
+   "name": "WTA Dubai, UAE Women Singles",
+   "parent_id": "sr:competition:2042",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2044",
+   "name": "WTA Dubai, UAE Women Doubles",
+   "parent_id": "sr:competition:2042",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2045",
+   "name": "WTA Pune, India",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2046",
+   "name": "WTA Pune, India Women Singles",
+   "parent_id": "sr:competition:2045",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2047",
+   "name": "WTA Pune, India Women Doubles",
+   "parent_id": "sr:competition:2045",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2048",
+   "name": "WTA Sydney, Australia",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2049",
+   "name": "WTA Sydney, Australia Women Singles",
+   "parent_id": "sr:competition:2048",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2050",
+   "name": "WTA Sydney, Australia Women Doubles",
+   "parent_id": "sr:competition:2048",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2051",
+   "name": "WTA Miami, USA",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2052",
+   "name": "WTA Miami, USA Women Singles",
+   "parent_id": "sr:competition:2051",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2053",
+   "name": "WTA Miami, USA Women Doubles",
+   "parent_id": "sr:competition:2051",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2054",
+   "name": "WTA Miami, USA Mixed Mixed",
+   "parent_id": "sr:competition:2051",
+   "type": "mixed",
+   "gender": "mixed",
+   "category": {
+    "id": "sr:category:6",
+    "name": "WTA"
+   }
+  },
+  {
+   "id": "sr:competition:2055",
+   "name": "Challenger Doha, Qatar",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2056",
+   "name": "Challenger Doha, Qatar Men Singles",
+   "parent_id": "sr:competition:2055",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2057",
+   "name": "Challenger Doha, Qatar Men Doubles",
+   "parent_id": "sr:competition:2055",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2058",
+   "name": "Challenger Sydney, Australia",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2059",
+   "name": "Challenger Sydney, Australia Men Singles",
+   "parent_id": "sr:competition:2058",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2060",
+   "name": "Challenger Sydney, Australia Men Doubles",
+   "parent_id": "sr:competition:2058",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2061",
+   "name": "Challenger Rome, Italy",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2062",
+   "name": "Challenger Rome, Italy Men Singles",
+   "parent_id": "sr:competition:2061",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2063",
+   "name": "Challenger Rome, Italy Men Doubles",
+   "parent_id": "sr:competition:2061",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2064",
+   "name": "Challenger Basel, Switzerland",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2065",
+   "name": "Challenger Basel, Switzerland Men Singles",
+   "parent_id": "sr:competition:2064",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2066",
+   "name": "Challenger Basel, Switzerland Men Doubles",
+   "parent_id": "sr:competition:2064",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2067",
+   "name": "Challenger Paris, France",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2068",
+   "name": "Challenger Paris, France Men Singles",
+   "parent_id": "sr:competition:2067",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2069",
+   "name": "Challenger Paris, France Men Doubles",
+   "parent_id": "sr:competition:2067",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2070",
+   "name": "Challenger Tokyo, Japan",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2071",
+   "name": "Challenger Tokyo, Japan Men Singles",
+   "parent_id": "sr:competition:2070",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2072",
+   "name": "Challenger Tokyo, Japan Men Doubles",
+   "parent_id": "sr:competition:2070",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2073",
+   "name": "Challenger Pune, India",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2074",
+   "name": "Challenger Pune, India Men Singles",
+   "parent_id": "sr:competition:2073",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2075",
+   "name": "Challenger Pune, India Men Doubles",
+   "parent_id": "sr:competition:2073",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2076",
+   "name": "Challenger Vienna, Austria",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2077",
+   "name": "Challenger Vienna, Austria Men Singles",
+   "parent_id": "sr:competition:2076",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2078",
+   "name": "Challenger Vienna, Austria Men Doubles",
+   "parent_id": "sr:competition:2076",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:72",
+    "name": "Challenger"
+   }
+  },
+  {
+   "id": "sr:competition:2079",
+   "name": "ITF Men Doha, Qatar",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2080",
+   "name": "ITF Men Doha, Qatar Men Singles",
+   "parent_id": "sr:competition:2079",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2081",
+   "name": "ITF Men Doha, Qatar Men Doubles",
+   "parent_id": "sr:competition:2079",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2082",
+   "name": "ITF Men Vienna, Austria",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2083",
+   "name": "ITF Men Vienna, Austria Men Singles",
+   "parent_id": "sr:competition:2082",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2084",
+   "name": "ITF Men Vienna, Austria Men Doubles",
+   "parent_id": "sr:competition:2082",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2085",
+   "name": "ITF Men Stuttgart, Germany",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2086",
+   "name": "ITF Men Stuttgart, Germany Men Singles",
+   "parent_id": "sr:competition:2085",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2087",
+   "name": "ITF Men Stuttgart, Germany Men Doubles",
+   "parent_id": "sr:competition:2085",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2088",
+   "name": "ITF Men Rome, Italy",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2089",
+   "name": "ITF Men Rome, Italy Men Singles",
+   "parent_id": "sr:competition:2088",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2090",
+   "name": "ITF Men Rome, Italy Men Doubles",
+   "parent_id": "sr:competition:2088",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2091",
+   "name": "ITF Men Miami, USA",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2092",
+   "name": "ITF Men Miami, USA Men Singles",
+   "parent_id": "sr:competition:2091",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2093",
+   "name": "ITF Men Miami, USA Men Doubles",
+   "parent_id": "sr:competition:2091",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2094",
+   "name": "ITF Men Basel, Switzerland",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2095",
+   "name": "ITF Men Basel, Switzerland Men Singles",
+   "parent_id": "sr:competition:2094",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2096",
+   "name": "ITF Men Basel, Switzerland Men Doubles",
+   "parent_id": "sr:competition:2094",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2097",
+   "name": "ITF Men Tokyo, Japan",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2098",
+   "name": "ITF Men Tokyo, Japan Men Singles",
+   "parent_id": "sr:competition:2097",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2099",
+   "name": "ITF Men Tokyo, Japan Men Doubles",
+   "parent_id": "sr:competition:2097",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2100",
+   "name": "ITF Men Pune, India",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2101",
+   "name": "ITF Men Pune, India Men Singles",
+   "parent_id": "sr:competition:2100",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2102",
+   "name": "ITF Men Pune, India Men Doubles",
+   "parent_id": "sr:competition:2100",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:76",
+    "name": "ITF Men"
+   }
+  },
+  {
+   "id": "sr:competition:2103",
+   "name": "ITF Women Basel, Switzerland",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2104",
+   "name": "ITF Women Basel, Switzerland Women Singles",
+   "parent_id": "sr:competition:2103",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2105",
+   "name": "ITF Women Basel, Switzerland Women Doubles",
+   "parent_id": "sr:competition:2103",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2106",
+   "name": "ITF Women Miami, USA",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2107",
+   "name": "ITF Women Miami, USA Women Singles",
+   "parent_id": "sr:competition:2106",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2108",
+   "name": "ITF Women Miami, USA Women Doubles",
+   "parent_id": "sr:competition:2106",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2109",
+   "name": "ITF Women Doha, Qatar",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2110",
+   "name": "ITF Women Doha, Qatar Women Singles",
+   "parent_id": "sr:competition:2109",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2111",
+   "name": "ITF Women Doha, Qatar Women Doubles",
+   "parent_id": "sr:competition:2109",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2112",
+   "name": "ITF Women Sydney, Australia",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2113",
+   "name": "ITF Women Sydney, Australia Women Singles",
+   "parent_id": "sr:competition:2112",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2114",
+   "name": "ITF Women Sydney, Australia Women Doubles",
+   "parent_id": "sr:competition:2112",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2115",
+   "name": "ITF Women Stuttgart, Germany",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2116",
+   "name": "ITF Women Stuttgart, Germany Women Singles",
+   "parent_id": "sr:competition:2115",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2117",
+   "name": "ITF Women Stuttgart, Germany Women Doubles",
+   "parent_id": "sr:competition:2115",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2118",
+   "name": "ITF Women Madrid, Spain",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2119",
+   "name": "ITF Women Madrid, Spain Women Singles",
+   "parent_id": "sr:competition:2118",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2120",
+   "name": "ITF Women Madrid, Spain Women Doubles",
+   "parent_id": "sr:competition:2118",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2121",
+   "name": "ITF Women Paris, France",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2122",
+   "name": "ITF Women Paris, France Women Singles",
+   "parent_id": "sr:competition:2121",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2123",
+   "name": "ITF Women Paris, France Women Doubles",
+   "parent_id": "sr:competition:2121",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2124",
+   "name": "ITF Women Pune, India",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2125",
+   "name": "ITF Women Pune, India Women Singles",
+   "parent_id": "sr:competition:2124",
+   "type": "singles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2126",
+   "name": "ITF Women Pune, India Women Doubles",
+   "parent_id": "sr:competition:2124",
+   "type": "doubles",
+   "gender": "women",
+   "category": {
+    "id": "sr:category:79",
+    "name": "ITF Women"
+   }
+  },
+  {
+   "id": "sr:competition:2127",
+   "name": "Davis Cup Stuttgart, Germany",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2128",
+   "name": "Davis Cup Stuttgart, Germany Men Singles",
+   "parent_id": "sr:competition:2127",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2129",
+   "name": "Davis Cup Stuttgart, Germany Men Doubles",
+   "parent_id": "sr:competition:2127",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2130",
+   "name": "Davis Cup Rome, Italy",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2131",
+   "name": "Davis Cup Rome, Italy Men Singles",
+   "parent_id": "sr:competition:2130",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2132",
+   "name": "Davis Cup Rome, Italy Men Doubles",
+   "parent_id": "sr:competition:2130",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2133",
+   "name": "Davis Cup Paris, France",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2134",
+   "name": "Davis Cup Paris, France Men Singles",
+   "parent_id": "sr:competition:2133",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2135",
+   "name": "Davis Cup Paris, France Men Doubles",
+   "parent_id": "sr:competition:2133",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2136",
+   "name": "Davis Cup Tokyo, Japan",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2137",
+   "name": "Davis Cup Tokyo, Japan Men Singles",
+   "parent_id": "sr:competition:2136",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2138",
+   "name": "Davis Cup Tokyo, Japan Men Doubles",
+   "parent_id": "sr:competition:2136",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2139",
+   "name": "Davis Cup Miami, USA",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2140",
+   "name": "Davis Cup Miami, USA Men Singles",
+   "parent_id": "sr:competition:2139",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2141",
+   "name": "Davis Cup Miami, USA Men Doubles",
+   "parent_id": "sr:competition:2139",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2142",
+   "name": "Davis Cup Madrid, Spain",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2143",
+   "name": "Davis Cup Madrid, Spain Men Singles",
+   "parent_id": "sr:competition:2142",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2144",
+   "name": "Davis Cup Madrid, Spain Men Doubles",
+   "parent_id": "sr:competition:2142",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2145",
+   "name": "Davis Cup Basel, Switzerland",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2146",
+   "name": "Davis Cup Basel, Switzerland Men Singles",
+   "parent_id": "sr:competition:2145",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2147",
+   "name": "Davis Cup Basel, Switzerland Men Doubles",
+   "parent_id": "sr:competition:2145",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2148",
+   "name": "Davis Cup Sydney, Australia",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2149",
+   "name": "Davis Cup Sydney, Australia Men Singles",
+   "parent_id": "sr:competition:2148",
+   "type": "singles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  },
+  {
+   "id": "sr:competition:2150",
+   "name": "Davis Cup Sydney, Australia Men Doubles",
+   "parent_id": "sr:competition:2148",
+   "type": "doubles",
+   "gender": "men",
+   "category": {
+    "id": "sr:category:785",
+    "name": "Davis Cup"
+   }
+  }
+ ]
+}
